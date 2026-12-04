@@ -2,13 +2,16 @@
 aep: 45
 title: "Offchain Compute Inventory"
 author: Anil Murty (@anilmurty)
-status: Draft
+status: Abandoned
 type: Standard
 category: Interface
 created: 2024-12-01
 updated: 2024-12-01
+<<<<<<< Updated upstream
 estimated-completion: 2026-08-31
 roadmap: minor
+=======
+>>>>>>> Stashed changes
 ---
 
 ## Motivation

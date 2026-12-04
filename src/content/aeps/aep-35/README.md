@@ -2,12 +2,16 @@
 aep: 35
 title: "Realtime Pricing In Akash Console"
 author: Anil Murty (@anilmurty)
-status: Draft
+status: Final
 type: Standard
 category: Interface
 created: 2024-12-01
 updated: 2024-03-19
+<<<<<<< Updated upstream
 estimated-completion: 2026-05-15
+=======
+completed: 2026-06-30
+>>>>>>> Stashed changes
 roadmap: minor
 ---
 

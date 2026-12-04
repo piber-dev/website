@@ -2,13 +2,16 @@
 aep: 44
 title: "Reserved Instances"
 author: Anil Murty (@anilmurty) Artur Troian (@troian)
-status: Draft
+status: Abandoned
 type: Standard
 category: Core
 created: 2024-12-01
 updated: 2025-01-11
+<<<<<<< Updated upstream
 estimated-completion: 2026-10-31
 roadmap: minor
+=======
+>>>>>>> Stashed changes
 ---
 
 ## Motivation
