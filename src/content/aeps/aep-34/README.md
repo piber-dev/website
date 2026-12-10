@@ -2,12 +2,64 @@
 aep: 34
 title: "Workload Log Forwarding via Akash Console"
 author: Anil Murty (@anilmurty) 
-status: Draft
+status: Final
 type: Standard
 category: Interface
 created: 2024-12-01
 updated: 2025-01-10
-estimated-completion: 2025-03-15
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+estimated-completion: 2026-02-28
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
+=======
+completed: 2026-04-07
+>>>>>>> Stashed changes
 roadmap: minor
 ---
 

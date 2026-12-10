@@ -2,13 +2,65 @@
 aep: 41
 title: "Standard Provider Attributes"
 author: Anil Murty (@anilmurty)
-status: Draft
+status: Abandoned
 type: Standard
 category: Interface
 created: 2024-12-01
-updated: 2024-12-01
-estimated-completion: 2025-04-30
+updated: 2024-07-30
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+estimated-completion: 2026-07-31
 roadmap: minor
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
+=======
+superseded-by: 86
+>>>>>>> Stashed changes
 ---
 
 ## Motivation
